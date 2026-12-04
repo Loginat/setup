@@ -1,15 +1,10 @@
----
-layout: default
-title: tailscale
----
-
-# Getting Started with Tailscale: A Simple Guide
+# Getting Started with Tailscale: A Shawn Guide
 
 ## What is Tailscale?
 
-Tailscale is a free-to-start app that lets your devices (laptop, phone, tablet, home computer, servers) talk to each other safely over the internet, as if they were all on the same home network. No complicated settings are needed.
+Tailscale is a free-to-use app that allows you to connect multiple devices together in a manner similar to the devices in your home.
 
-Your group of connected devices is called a **tailnet**. Think of it as a private club for your devices: only the ones you invite can get in.
+Your group of connected devices is called a **tailnet**.
 
 ---
 
@@ -17,37 +12,27 @@ Your group of connected devices is called a **tailnet**. Think of it as a privat
 
 You will need:
 
-- A computer or phone connected to the internet
-- An account with one of these services: **Google, Microsoft, Apple, or GitHub**. Tailscale uses one of these to sign you in, so you don't need to create a new password.
-- About 5 minutes
+- A computer connected to the internet
+- A Google account, Tailscale will use this to log in
+- About 5-10 minutes
 
 ---
 
 ## Part 1: Install Tailscale on Your Device
 
-### On Windows
-
-1. Go to **https://tailscale.com/download** in your web browser.
+1. Go to [tailscale.com/download](https://tailscale.com/download) in your web browser.
 2. Click **Download Tailscale for Windows**.
 3. Open the downloaded file and follow the on-screen prompts. Click **Yes** or **Next** when asked.
 4. When it finishes, look for the Tailscale icon in the bottom-right corner of your screen (near the clock). Click it and choose **Log in**.
-5. A web page will open. Choose your sign-in method (Google, Microsoft, Apple, or GitHub) and sign in.
+5. A web page will open. Choose "Sign in with Google".
 6. Click **Connect** when asked to approve the device.
-
-### On Mac
-
-1. Open the **App Store** on your Mac and search for **Tailscale**, or go to **https://tailscale.com/download**.
-2. Click **Get**, then **Install**.
-3. Open the app. You'll see a small Tailscale icon at the top of your screen (the menu bar).
-4. Click the icon and choose **Log in**.
-5. Sign in with your Google, Microsoft, Apple, or GitHub account.
-6. If your Mac asks for permission to add a VPN configuration, click **Allow**. This is normal and required for Tailscale to work.
 
 ---
 
 ## Part 2: Check That It's Working
 
-1. Open the Tailscale app or click its icon.
+1. Open the Tailscale app. 
+    - To do this, press your Windows key and type in "Tailscale".
 2. You should see a **Connected** status or a toggle switch turned **on**.
 3. You should also see your device's name in the list. This means it has joined your tailnet.
 
@@ -59,10 +44,7 @@ Once you install Tailscale on a second device and sign in with the **same accoun
 
 A **server** is a computer that stays on and shares things with your other devices, such as files, a website, or an app. Adding it to your tailnet lets you reach it from anywhere, privately and securely, without exposing it to the public internet.
 
-### Step by step
-
-1. Click this link to add the server to your tailnet.
-    - **[the link](https://login.tailscale.com/admin/invite/UPaeQqRA9bLEW5QdtbJF11)**
+To add the MC server to your Tailnet, click **[this link](https://login.tailscale.com/admin/invite/UPaeQqRA9bLEW5QdtbJF11)**.
 
 ## Troubleshooting
 
@@ -77,5 +59,4 @@ A **server** is a computer that stays on and shares things with your other devic
 
 ## Need More Help?
 
-- Tailscale's official help center: **https://tailscale.com/kb**
 - Contact me.
