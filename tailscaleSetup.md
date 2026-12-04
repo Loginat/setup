@@ -1,5 +1,6 @@
 ---
-layout:default
+layout: default
+title: tailscale
 ---
 
 # Getting Started with Tailscale: A Shawn Guide
