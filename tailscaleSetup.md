@@ -1,8 +1,3 @@
----
-layout: default
-title: tailscale
----
-
 # Getting Started w/Tailscale: A Shawn Guide
 
 ## What is Tailscale?
