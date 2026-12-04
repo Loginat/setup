@@ -12,7 +12,8 @@ Your group of connected devices is called a **tailnet**.
 
 You will need:
 
-- A computer connected to the internet. **Use the computer that you plan on using to play on the Minecraft server**.
+- A computer connected to the internet. 
+    - **IMPORTANT:** Use the computer that you plan on using to play on the Minecraft server. Do not set this up on your phone.
 - A Google account, Tailscale will use this to log in
 - About 5-10 minutes
 
