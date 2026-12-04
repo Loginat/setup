@@ -3,6 +3,8 @@ layout: default
 title: tailscale
 ---
 
+# Getting Started w/Tailscale: A Shawn Guide
+
 ## What is Tailscale?
 
 Tailscale is a free-to-use app that allows you to connect multiple devices together in a manner similar to the devices in your home.
